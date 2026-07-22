@@ -1,0 +1,27 @@
+{
+  "name": "@thamrh/hr-ai-server",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "sync:contract": "node ../scripts/sync-canonical-contract.mjs",
+    "build": "npm run sync:contract && tsc -p tsconfig.build.json",
+    "start": "node dist/main.js",
+    "start:dev": "ts-node-dev --respawn --transpile-only src/main.ts",
+    "check:isolation": "node test/check-isolation.mjs",
+    "test:routing": "node test/model-routing.mjs",
+    "test": "npm run build && npm run check:isolation && node test/hr-ai-runtime.mjs && npm run test:routing && node test/controlled-adapter.mjs && node test/tool-contract-validation.mjs"
+  },
+  "dependencies": {
+    "@nestjs/common": "11.1.28",
+    "@nestjs/core": "11.1.28",
+    "@nestjs/platform-express": "11.1.28",
+    "reflect-metadata": "0.2.2",
+    "rxjs": "7.8.2",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "20.17.30",
+    "ts-node-dev": "2.0.0",
+    "typescript": "5.7.3"
+  }
+}

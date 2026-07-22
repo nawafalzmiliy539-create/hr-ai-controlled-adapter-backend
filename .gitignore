@@ -1,0 +1,4 @@
+hr-ai-server/node_modules/
+hr-ai-server/dist/
+hr-ai-server/evidence/
+*.log 

@@ -1,0 +1,533 @@
+{
+  "schemaVersion": "1.0.0",
+  "fixtureMeta": {
+    "fixtureId": "hr-ai-fixture-2026-07-17",
+    "title": "NexaBloom HR AI fictional test fixture",
+    "allDataIsFictional": true,
+    "containsRealEmployees": false,
+    "containsApiKeys": false,
+    "referenceDate": "2026-07-17",
+    "timezone": "Asia/Dubai",
+    "birthdayWindowRule": "Exclude the reference date and include birthdays from referenceDate + 1 day through referenceDate + days, inclusive.",
+    "sortRules": {
+      "employees": "employeeId ascending",
+      "departmentMix": "count descending, then department ascending",
+      "birthdays": "daysUntil ascending, then employeeId ascending",
+      "dataQualityIssues": "employeeId ascending"
+    },
+    "productionNote": "This is a synthetic test contract. Production response allowlists, wrapper behavior, DOB source of truth and backend confirmation remain separate approval items."
+  },
+  "company": {
+    "companyId": "cmp-fixture-hr-001",
+    "name": "NexaBloom Test Company LLC",
+    "displayNameAr": "شركة نكسابلوم التجريبية ذ.م.م",
+    "isFictional": true,
+    "country": "AE"
+  },
+  "controlledValues": {
+    "employeeStatuses": [
+      "active",
+      "on_leave",
+      "terminated"
+    ],
+    "tiers": [
+      "bronze",
+      "silver",
+      "gold",
+      "platinum"
+    ],
+    "genders": [
+      "female",
+      "male",
+      "non_binary"
+    ],
+    "maritalStatuses": [
+      "single",
+      "married",
+      "divorced"
+    ],
+    "dataQualityFields": [
+      "department",
+      "jobTitle",
+      "employeeCode"
+    ]
+  },
+  "employees": [
+    {
+      "employeeId": "emp-001",
+      "companyId": "cmp-fixture-hr-001",
+      "fullName": "Mira Zayd Al Noor",
+      "email": "mira.noor@nexabloom.example",
+      "department": "Engineering",
+      "jobTitle": "Backend Engineer",
+      "employeeStatus": "active",
+      "tier": "gold",
+      "gender": "female",
+      "dateOfBirth": "1994-07-19",
+      "maritalStatus": "married",
+      "childCount": 1,
+      "employeeCode": "NB-001"
+    },
+    {
+      "employeeId": "emp-002",
+      "companyId": "cmp-fixture-hr-001",
+      "fullName": "Tariq Nabil Al Sahl",
+      "email": "tariq.sahl@nexabloom.example",
+      "department": "Engineering",
+      "jobTitle": "Frontend Engineer",
+      "employeeStatus": "active",
+      "tier": "silver",
+      "gender": "male",
+      "dateOfBirth": "1998-07-24",
+      "maritalStatus": "single",
+      "childCount": 0,
+      "employeeCode": "NB-002"
+    },
+    {
+      "employeeId": "emp-003",
+      "companyId": "cmp-fixture-hr-001",
+      "fullName": "Rana Kareem Al Ward",
+      "email": "rana.ward@nexabloom.example",
+      "department": "People Operations",
+      "jobTitle": "HR Specialist",
+      "employeeStatus": "on_leave",
+      "tier": "gold",
+      "gender": "female",
+      "dateOfBirth": "1991-07-25",
+      "maritalStatus": "married",
+      "childCount": 2,
+      "employeeCode": "NB-003"
+    },
+    {
+      "employeeId": "emp-004",
+      "companyId": "cmp-fixture-hr-001",
+      "fullName": "Sami Adel Al Rih",
+      "email": "sami.rih@nexabloom.example",
+      "department": "Finance",
+      "jobTitle": "Financial Analyst",
+      "employeeStatus": "active",
+      "tier": "bronze",
+      "gender": "male",
+      "dateOfBirth": "1988-08-01",
+      "maritalStatus": "married",
+      "childCount": 3,
+      "employeeCode": "NB-004"
+    },
+    {
+      "employeeId": "emp-005",
+      "companyId": "cmp-fixture-hr-001",
+      "fullName": "Noura Basil Al Qamar",
+      "email": "noura.qamar@nexabloom.example",
+      "department": null,
+      "jobTitle": "Talent Coordinator",
+      "employeeStatus": "active",
+      "tier": "silver",
+      "gender": "female",
+      "dateOfBirth": "1996-08-16",
+      "maritalStatus": "single",
+      "childCount": 0,
+      "employeeCode": "NB-005"
+    },
+    {
+      "employeeId": "emp-006",
+      "companyId": "cmp-fixture-hr-001",
+      "fullName": "Khalid Rami Al Durr",
+      "email": "khalid.durr@nexabloom.example",
+      "department": "Marketing",
+      "jobTitle": "Campaign Manager",
+      "employeeStatus": "terminated",
+      "tier": "gold",
+      "gender": "male",
+      "dateOfBirth": "1986-08-17",
+      "maritalStatus": "married",
+      "childCount": 2,
+      "employeeCode": "NB-006"
+    },
+    {
+      "employeeId": "emp-007",
+      "companyId": "cmp-fixture-hr-001",
+      "fullName": "Layan Hadi Al Bahr",
+      "email": "layan.bahr@nexabloom.example",
+      "department": "Customer Success",
+      "jobTitle": "Account Partner",
+      "employeeStatus": "active",
+      "tier": "gold",
+      "gender": "female",
+      "dateOfBirth": "1999-12-03",
+      "maritalStatus": "single",
+      "childCount": 0,
+      "employeeCode": "NB-007"
+    },
+    {
+      "employeeId": "emp-008",
+      "companyId": "cmp-fixture-hr-001",
+      "fullName": "Omar Zain Al Wadi",
+      "email": "omar.wadi@nexabloom.example",
+      "department": "Engineering",
+      "jobTitle": "QA Engineer",
+      "employeeStatus": "on_leave",
+      "tier": "silver",
+      "gender": "male",
+      "dateOfBirth": "1993-03-11",
+      "maritalStatus": "married",
+      "childCount": 1,
+      "employeeCode": "NB-008"
+    },
+    {
+      "employeeId": "emp-009",
+      "companyId": "cmp-fixture-hr-001",
+      "fullName": "Salma Fares Al Shams",
+      "email": "salma.shams@nexabloom.example",
+      "department": "People Operations",
+      "jobTitle": null,
+      "employeeStatus": "active",
+      "tier": "bronze",
+      "gender": "female",
+      "dateOfBirth": "1997-05-20",
+      "maritalStatus": "married",
+      "childCount": 0,
+      "employeeCode": "NB-009"
+    },
+    {
+      "employeeId": "emp-010",
+      "companyId": "cmp-fixture-hr-001",
+      "fullName": "Yousef Majid Al Nahr",
+      "email": "yousef.nahr@nexabloom.example",
+      "department": "Finance",
+      "jobTitle": "Payroll Officer",
+      "employeeStatus": "active",
+      "tier": "silver",
+      "gender": "male",
+      "dateOfBirth": "1990-10-14",
+      "maritalStatus": "married",
+      "childCount": 4,
+      "employeeCode": "NB-010"
+    },
+    {
+      "employeeId": "emp-011",
+      "companyId": "cmp-fixture-hr-001",
+      "fullName": "Dana Rashed Al Amal",
+      "email": "dana.amal@nexabloom.example",
+      "department": "Marketing",
+      "jobTitle": "Content Strategist",
+      "employeeStatus": "active",
+      "tier": "gold",
+      "gender": "non_binary",
+      "dateOfBirth": "1995-01-29",
+      "maritalStatus": "single",
+      "childCount": 0,
+      "employeeCode": "NB-011"
+    },
+    {
+      "employeeId": "emp-012",
+      "companyId": "cmp-fixture-hr-001",
+      "fullName": "Fadi Tamer Al Ghaf",
+      "email": "fadi.ghaf@nexabloom.example",
+      "department": "Customer Success",
+      "jobTitle": "Support Lead",
+      "employeeStatus": "terminated",
+      "tier": "bronze",
+      "gender": "male",
+      "dateOfBirth": "1985-09-07",
+      "maritalStatus": "married",
+      "childCount": 2,
+      "employeeCode": "NB-012"
+    },
+    {
+      "employeeId": "emp-013",
+      "companyId": "cmp-fixture-hr-001",
+      "fullName": "Hala Samir Al Nada",
+      "email": "hala.nada@nexabloom.example",
+      "department": "Engineering",
+      "jobTitle": "Data Engineer",
+      "employeeStatus": "active",
+      "tier": "gold",
+      "gender": "female",
+      "dateOfBirth": "1992-04-18",
+      "maritalStatus": "divorced",
+      "childCount": 1,
+      "employeeCode": null
+    },
+    {
+      "employeeId": "emp-014",
+      "companyId": "cmp-fixture-hr-001",
+      "fullName": "Ziad Munir Al Falaq",
+      "email": "ziad.falaq@nexabloom.example",
+      "department": "People Operations",
+      "jobTitle": "Learning Partner",
+      "employeeStatus": "active",
+      "tier": "platinum",
+      "gender": "male",
+      "dateOfBirth": "1989-11-26",
+      "maritalStatus": "married",
+      "childCount": 3,
+      "employeeCode": "NB-014"
+    },
+    {
+      "employeeId": "emp-015",
+      "companyId": "cmp-fixture-hr-001",
+      "fullName": "Reem Jaber Al Sahab",
+      "email": "reem.sahab@nexabloom.example",
+      "department": "Product",
+      "jobTitle": "Product Designer",
+      "employeeStatus": "on_leave",
+      "tier": "silver",
+      "gender": "female",
+      "dateOfBirth": "2000-02-09",
+      "maritalStatus": "single",
+      "childCount": 0,
+      "employeeCode": "NB-015"
+    },
+    {
+      "employeeId": "emp-016",
+      "companyId": "cmp-fixture-hr-001",
+      "fullName": "Nadir Ihab Al Safa",
+      "email": "nadir.safa@nexabloom.example",
+      "department": null,
+      "jobTitle": null,
+      "employeeStatus": "active",
+      "tier": "bronze",
+      "gender": "male",
+      "dateOfBirth": "1996-06-30",
+      "maritalStatus": "single",
+      "childCount": 0,
+      "employeeCode": null
+    }
+  ],
+  "functionContracts": {
+    "commonRules": {
+      "companyScope": "companyId is resolved from the authenticated HR user on the server and is never accepted from the model or client.",
+      "readOnly": true,
+      "defaultPagination": {
+        "page": 1,
+        "limit": 10
+      },
+      "paginationLimits": {
+        "minimumPage": 1,
+        "minimumLimit": 1,
+        "maximumLimit": 100
+      },
+      "successEnvelope": {
+        "ok": true,
+        "data": "function-specific data",
+        "meta": "included only for paginated results"
+      },
+      "errorEnvelope": {
+        "ok": false,
+        "error": {
+          "code": "VALIDATION_ERROR | HR_DATA_UNAVAILABLE",
+          "message": "safe localized message without stack traces, database details or partial employee data"
+        }
+      }
+    },
+    "getEmployeeCount": {
+      "input": {
+        "status": "optional: active | on_leave | terminated"
+      },
+      "output": {
+        "ok": true,
+        "data": {
+          "count": "integer",
+          "status": "requested status or null"
+        }
+      }
+    },
+    "filterEmployees": {
+      "input": {
+        "filters": {
+          "search": "optional string",
+          "departments": "optional string[]",
+          "jobTitles": "optional string[]",
+          "employeeStatuses": "optional employee status[]",
+          "tiers": "optional tier[]",
+          "genders": "optional gender[]",
+          "maritalStatuses": "optional marital status[]",
+          "minimumChildCount": "optional non-negative integer"
+        },
+        "page": "optional integer from 1",
+        "limit": "optional integer from 1 to 100"
+      },
+      "output": {
+        "ok": true,
+        "data": [
+          {
+            "employeeId": "string",
+            "fullName": "string",
+            "department": "string or null",
+            "jobTitle": "string or null",
+            "employeeStatus": "employee status",
+            "tier": "tier"
+          }
+        ],
+        "meta": {
+          "total": "integer",
+          "page": "integer",
+          "limit": "integer",
+          "totalPages": "integer",
+          "hasNextPage": "boolean",
+          "hasPreviousPage": "boolean"
+        }
+      }
+    },
+    "getDepartmentMix": {
+      "input": {},
+      "output": {
+        "ok": true,
+        "data": {
+          "byDepartment": [
+            {
+              "department": "string",
+              "count": "integer"
+            }
+          ],
+          "unassignedCount": "integer",
+          "largestDepartment": {
+            "department": "string",
+            "count": "integer"
+          }
+        }
+      }
+    },
+    "getDataQualityFlags": {
+      "input": {
+        "missingFields": "optional subset of department | jobTitle | employeeCode; defaults to all three",
+        "includeEmployees": "optional boolean; true only when the prompt requests records",
+        "page": "optional integer from 1",
+        "limit": "optional integer from 1 to 100"
+      },
+      "output": {
+        "ok": true,
+        "data": {
+          "flagCounts": {
+            "missingDepartment": "integer",
+            "missingJobTitle": "integer",
+            "missingEmployeeCode": "integer",
+            "recordsWithAnySelectedIssue": "integer"
+          },
+          "employees": "optional minimal list of employeeId, fullName and missingFields"
+        },
+        "meta": "pagination metadata when employees are included"
+      }
+    },
+    "getUpcomingBirthdays": {
+      "input": {
+        "days": "required: 7 | 30",
+        "asOfDate": "required test date in YYYY-MM-DD; production uses server date in Asia/Dubai",
+        "page": "optional integer from 1",
+        "limit": "optional integer from 1 to 100"
+      },
+      "output": {
+        "ok": true,
+        "data": {
+          "days": "7 or 30",
+          "asOfDate": "YYYY-MM-DD",
+          "birthdays": [
+            {
+              "employeeId": "string",
+              "fullName": "string",
+              "birthdayMonthDay": "MM-DD",
+              "daysUntil": "integer"
+            }
+          ]
+        },
+        "meta": "pagination metadata"
+      },
+      "privacyRule": "The birth year is not returned by the function."
+    }
+  },
+  "controlledTestFacts": {
+    "employeeCounts": {
+      "total": 16,
+      "active": 11,
+      "on_leave": 3,
+      "terminated": 2
+    },
+    "departmentMix": [
+      {
+        "department": "Engineering",
+        "count": 4
+      },
+      {
+        "department": "People Operations",
+        "count": 3
+      },
+      {
+        "department": "Customer Success",
+        "count": 2
+      },
+      {
+        "department": "Finance",
+        "count": 2
+      },
+      {
+        "department": "Marketing",
+        "count": 2
+      },
+      {
+        "department": "Product",
+        "count": 1
+      }
+    ],
+    "unassignedDepartmentCount": 2,
+    "largestDepartment": {
+      "department": "Engineering",
+      "count": 4
+    },
+    "dataQuality": {
+      "recordsWithAnyIssue": 4,
+      "missingDepartment": [
+        "emp-005",
+        "emp-016"
+      ],
+      "missingJobTitle": [
+        "emp-009",
+        "emp-016"
+      ],
+      "missingEmployeeCode": [
+        "emp-013",
+        "emp-016"
+      ]
+    },
+    "upcomingBirthdays": {
+      "7": [
+        {
+          "employeeId": "emp-001",
+          "birthdayMonthDay": "07-19",
+          "daysUntil": 2
+        },
+        {
+          "employeeId": "emp-002",
+          "birthdayMonthDay": "07-24",
+          "daysUntil": 7
+        }
+      ],
+      "30": [
+        {
+          "employeeId": "emp-001",
+          "birthdayMonthDay": "07-19",
+          "daysUntil": 2
+        },
+        {
+          "employeeId": "emp-002",
+          "birthdayMonthDay": "07-24",
+          "daysUntil": 7
+        },
+        {
+          "employeeId": "emp-003",
+          "birthdayMonthDay": "07-25",
+          "daysUntil": 8
+        },
+        {
+          "employeeId": "emp-004",
+          "birthdayMonthDay": "08-01",
+          "daysUntil": 15
+        },
+        {
+          "employeeId": "emp-005",
+          "birthdayMonthDay": "08-16",
+          "daysUntil": 30
+        }
+      ]
+    }
+  }
+}
